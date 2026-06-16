@@ -1,0 +1,2335 @@
+[Skip to content](https://github.com/CloakHQ/CloakBrowser#start-of-content)
+
+## Navigation Menu
+
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FCloakHQ%2FCloakBrowser)
+- PlatformAI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)[GitHub ModelsManage and compare prompts](https://github.com/features/models)[MCP RegistryNewIntegrate external tools](https://github.com/mcp)DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)[View all features](https://github.com/features)
+- AI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)[GitHub ModelsManage and compare prompts](https://github.com/features/models)[MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+- [GitHub ModelsManage and compare prompts](https://github.com/features/models)
+- [MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+- APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+
+## Navigation Menu
+
+- SolutionsBY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)[View all solutions](https://github.com/solutions)
+- BY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+- BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+- BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+- ResourcesEXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)[View all resources](https://github.com/resources)
+- EXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+
+## Navigation Menu
+
+- EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+- SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+- Open SourceCOMMUNITY[GitHub SponsorsFund open source developers](https://github.com/sponsors)PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- COMMUNITY[GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- [GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+- REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+- EnterpriseENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- ENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [Pricing](https://github.com/pricing)
+- AI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)[GitHub ModelsManage and compare prompts](https://github.com/features/models)[MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+- [GitHub ModelsManage and compare prompts](https://github.com/features/models)
+- [MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+
+## Navigation Menu
+
+- DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+- APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+- [GitHub ModelsManage and compare prompts](https://github.com/features/models)
+- [MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+[GitHub ModelsManage and compare prompts](https://github.com/features/models)
+[MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+[ActionsAutomate any workflow](https://github.com/features/actions)
+[CodespacesInstant dev environments](https://github.com/features/codespaces)
+[IssuesPlan and track work](https://github.com/features/issues)
+[Code ReviewManage code changes](https://github.com/features/code-review)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+[Why GitHub](https://github.com/why-github)
+[Documentation](https://docs.github.com)
+[Blog](https://github.blog)
+[Changelog](https://github.blog/changelog)
+[Marketplace](https://github.com/marketplace)
+[View all features](https://github.com/features)
+- BY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+## Navigation Menu
+
+- BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+- BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+[Enterprises](https://github.com/enterprise)
+[Small and medium teams](https://github.com/team)
+[Startups](https://github.com/enterprise/startups)
+[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+[App Modernization](https://github.com/solutions/use-case/app-modernization)
+[DevSecOps](https://github.com/solutions/use-case/devsecops)
+[DevOps](https://github.com/solutions/use-case/devops)
+[CI/CD](https://github.com/solutions/use-case/ci-cd)
+[View all use cases](https://github.com/solutions/use-case)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+[Healthcare](https://github.com/solutions/industry/healthcare)
+[Financial services](https://github.com/solutions/industry/financial-services)
+[Manufacturing](https://github.com/solutions/industry/manufacturing)
+[Government](https://github.com/solutions/industry/government)
+[View all industries](https://github.com/solutions/industry)
+[View all solutions](https://github.com/solutions)
+- EXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+- EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+
+## Navigation Menu
+
+- SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+[AI](https://github.com/resources/articles?topic=ai)
+[Software Development](https://github.com/resources/articles?topic=software-development)
+[DevOps](https://github.com/resources/articles?topic=devops)
+[Security](https://github.com/resources/articles?topic=security)
+[View all topics](https://github.com/resources/articles)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+[Customer stories](https://github.com/customer-stories)
+[Events & webinars](https://github.com/resources/events)
+[Ebooks & reports](https://github.com/resources/whitepapers)
+[Business insights](https://github.com/solutions/executive-insights)
+[GitHub Skills](https://skills.github.com)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+[Documentation](https://docs.github.com)
+[Customer support](https://support.github.com)
+[Community forum](https://github.com/orgs/community/discussions)
+[Trust center](https://github.com/trust-center)
+[Partners](https://github.com/partners)
+[View all resources](https://github.com/resources)
+- COMMUNITY[GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- [GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+- REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+- [GitHub SponsorsFund open source developers](https://github.com/sponsors)
+[GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+[Security Lab](https://securitylab.github.com)
+[Maintainer Community](https://maintainers.github.com)
+[Accelerator](https://github.com/accelerator)
+[GitHub Stars](https://stars.github.com)
+[Archive Program](https://archiveprogram.github.com)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+[Topics](https://github.com/topics)
+[Trending](https://github.com/trending)
+[Collections](https://github.com/collections)
+- ENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+
+## Navigation Menu
+
+- AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+[Pricing](https://github.com/pricing)
+
+# Search code, repositories, users, issues, pull requests...
+[Search syntax tips](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax)
+
+# Provide feedback
+We read every piece of feedback, and take your input very seriously.
+
+## Use saved searches to filter your results more quickly
+
+To see all available qualifiers, see our [documentation](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax).
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FCloakHQ%2FCloakBrowser)
+[Sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=CloakHQ%2FCloakBrowser)
+[Reload](https://github.com/CloakHQ/CloakBrowser)
+[Reload](https://github.com/CloakHQ/CloakBrowser)
+[Reload](https://github.com/CloakHQ/CloakBrowser)
+[CloakHQ](https://github.com/CloakHQ)
+[CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
+- 
+
+
+
+
+
+
+
+
+              Uh oh!
+
+              There was an error while loading. [Please reload this page](https://github.com/CloakHQ/CloakBrowser).
+
+
+
+
+
+
+- 
+            [Notifications](https://github.com/login?return_to=%2FCloakHQ%2FCloakBrowser)    You must be signed in to change notification settings
+
+
+- 
+          [Fork
+    120](https://github.com/login?return_to=%2FCloakHQ%2FCloakBrowser)
+
+- 
+
+        [Star
+          1.4k](https://github.com/login?return_to=%2FCloakHQ%2FCloakBrowser)
+
+### Uh oh!
+
+There was an error while loading. [Please reload this page](https://github.com/CloakHQ/CloakBrowser).
+[Notifications](https://github.com/login?return_to=%2FCloakHQ%2FCloakBrowser)
+[Fork
+    120](https://github.com/login?return_to=%2FCloakHQ%2FCloakBrowser)
+[Star
+          1.4k](https://github.com/login?return_to=%2FCloakHQ%2FCloakBrowser)
+- 
+  [Code](https://github.com/CloakHQ/CloakBrowser)
+- 
+  [Issues
+          38](https://github.com/CloakHQ/CloakBrowser/issues)
+- 
+  [Pull requests
+          1](https://github.com/CloakHQ/CloakBrowser/pulls)
+- 
+  [Discussions](https://github.com/CloakHQ/CloakBrowser/discussions)
+- 
+  [Actions](https://github.com/CloakHQ/CloakBrowser/actions)
+- 
+  [Projects](https://github.com/CloakHQ/CloakBrowser/projects)
+- 
+  [Security and quality
+          0](https://github.com/CloakHQ/CloakBrowser/security)
+- 
+  [Insights](https://github.com/CloakHQ/CloakBrowser/pulse)
+[Code](https://github.com/CloakHQ/CloakBrowser)
+[Issues
+          38](https://github.com/CloakHQ/CloakBrowser/issues)
+[Pull requests
+          1](https://github.com/CloakHQ/CloakBrowser/pulls)
+[Discussions](https://github.com/CloakHQ/CloakBrowser/discussions)
+[Actions](https://github.com/CloakHQ/CloakBrowser/actions)
+[Projects](https://github.com/CloakHQ/CloakBrowser/projects)
+[Security and quality
+          0](https://github.com/CloakHQ/CloakBrowser/security)
+[Insights](https://github.com/CloakHQ/CloakBrowser/pulse)
+- 
+
+
+    [Code](https://github.com/CloakHQ/CloakBrowser)
+
+
+- 
+
+
+    [Issues](https://github.com/CloakHQ/CloakBrowser/issues)
+
+
+- 
+
+
+    [Pull requests](https://github.com/CloakHQ/CloakBrowser/pulls)
+
+
+- 
+
+
+    [Discussions](https://github.com/CloakHQ/CloakBrowser/discussions)
+
+
+- 
+
+
+    [Actions](https://github.com/CloakHQ/CloakBrowser/actions)
+
+
+- 
+
+
+    [Projects](https://github.com/CloakHQ/CloakBrowser/projects)
+
+
+- 
+
+
+    [Security and quality](https://github.com/CloakHQ/CloakBrowser/security)
+
+
+- 
+
+
+    [Insights](https://github.com/CloakHQ/CloakBrowser/pulse)
+
+
+[Code](https://github.com/CloakHQ/CloakBrowser)
+[Issues](https://github.com/CloakHQ/CloakBrowser/issues)
+[Pull requests](https://github.com/CloakHQ/CloakBrowser/pulls)
+[Discussions](https://github.com/CloakHQ/CloakBrowser/discussions)
+[Actions](https://github.com/CloakHQ/CloakBrowser/actions)
+[Projects](https://github.com/CloakHQ/CloakBrowser/projects)
+[Security and quality](https://github.com/CloakHQ/CloakBrowser/security)
+[Insights](https://github.com/CloakHQ/CloakBrowser/pulse)
+
+# CloakHQ/CloakBrowser
+
+[Branches](https://github.com/CloakHQ/CloakBrowser/branches)
+[Tags](https://github.com/CloakHQ/CloakBrowser/tags)
+
+## History
+[142 Commits](https://github.com/CloakHQ/CloakBrowser/commits/main/)
+[.github](https://github.com/CloakHQ/CloakBrowser/tree/main/.github)
+[.github](https://github.com/CloakHQ/CloakBrowser/tree/main/.github)
+[bin](https://github.com/CloakHQ/CloakBrowser/tree/main/bin)
+[bin](https://github.com/CloakHQ/CloakBrowser/tree/main/bin)
+[cloakbrowser](https://github.com/CloakHQ/CloakBrowser/tree/main/cloakbrowser)
+[cloakbrowser](https://github.com/CloakHQ/CloakBrowser/tree/main/cloakbrowser)
+[examples](https://github.com/CloakHQ/CloakBrowser/tree/main/examples)
+[examples](https://github.com/CloakHQ/CloakBrowser/tree/main/examples)
+[images](https://github.com/CloakHQ/CloakBrowser/tree/main/images)
+[images](https://github.com/CloakHQ/CloakBrowser/tree/main/images)
+[js](https://github.com/CloakHQ/CloakBrowser/tree/main/js)
+[js](https://github.com/CloakHQ/CloakBrowser/tree/main/js)
+[tests](https://github.com/CloakHQ/CloakBrowser/tree/main/tests)
+[tests](https://github.com/CloakHQ/CloakBrowser/tree/main/tests)
+[.gitattributes](https://github.com/CloakHQ/CloakBrowser/blob/main/.gitattributes)
+[.gitattributes](https://github.com/CloakHQ/CloakBrowser/blob/main/.gitattributes)
+[.gitignore](https://github.com/CloakHQ/CloakBrowser/blob/main/.gitignore)
+[.gitignore](https://github.com/CloakHQ/CloakBrowser/blob/main/.gitignore)
+[BINARY-LICENSE.md](https://github.com/CloakHQ/CloakBrowser/blob/main/BINARY-LICENSE.md)
+[BINARY-LICENSE.md](https://github.com/CloakHQ/CloakBrowser/blob/main/BINARY-LICENSE.md)
+[CHANGELOG.md](https://github.com/CloakHQ/CloakBrowser/blob/main/CHANGELOG.md)
+[CHANGELOG.md](https://github.com/CloakHQ/CloakBrowser/blob/main/CHANGELOG.md)
+[Dockerfile](https://github.com/CloakHQ/CloakBrowser/blob/main/Dockerfile)
+[Dockerfile](https://github.com/CloakHQ/CloakBrowser/blob/main/Dockerfile)
+[LICENSE](https://github.com/CloakHQ/CloakBrowser/blob/main/LICENSE)
+[LICENSE](https://github.com/CloakHQ/CloakBrowser/blob/main/LICENSE)
+[README.md](https://github.com/CloakHQ/CloakBrowser/blob/main/README.md)
+[README.md](https://github.com/CloakHQ/CloakBrowser/blob/main/README.md)
+[pyproject.toml](https://github.com/CloakHQ/CloakBrowser/blob/main/pyproject.toml)
+[pyproject.toml](https://github.com/CloakHQ/CloakBrowser/blob/main/pyproject.toml)
+
+## Repository files navigation
+- [README](https://github.com/CloakHQ/CloakBrowser)
+- [MIT license](https://github.com/CloakHQ/CloakBrowser)
+[README](https://github.com/CloakHQ/CloakBrowser)
+[MIT license](https://github.com/CloakHQ/CloakBrowser)
+
+### Stealth Chromium that passes every bot detection test.
+
+https://camo.githubusercontent.com/e62e994d725c2bb03c55e3ccc1cdd4f9fc15df681764d7547d5d909c535bf389/68747470733a2f2f692e696d6775722e636f6d2f497642304974372e676966 Cloudflare Turnstile — 3 live tests passing (headed mode, macOS)
+Drop-in Playwright/Puppeteer replacement for Python and JavaScript. Same API, same code — just swap the import. 3 lines of code, 30 seconds to unblock.
+- 49 source-level C++ patches — canvas, WebGL, audio, fonts, GPU, screen, WebRTC, network timing, automation signals, CDP input behavior
+- humanize=True — human-like mouse curves, keyboard timing, and scroll patterns. One flag, behavioral detection passes
+- 0.9 reCAPTCHA v3 score — human-level, server-verified
+- Passes Cloudflare Turnstile, FingerprintJS, BrowserScan — tested against 30+ detection sites
+- Auto-updating binary — background update checks, always on the latest stealth build
+- pip install cloakbrowser or npm install cloakbrowser — binary auto-downloads, zero config
+- Free and open source — no subscriptions, no usage limits
+
+```
+humanize=True
+```
+
+
+```
+pip install cloakbrowser
+```
+
+
+```
+npm install cloakbrowser
+```
+
+Try it now — no install needed:
+
+```
+docker run --rm cloakhq/cloakbrowser cloaktest
+```
+
+Python:
+
+```
+from cloakbrowser import launch browser = launch() page = browser.new_page() page.goto("https://protected-site.com") # no more blocks browser.close()
+```
+
+JavaScript (Playwright):
+
+```
+import { launch } from 'cloakbrowser'; const browser = await launch(); const page = await browser.newPage(); await page.goto('https://protected-site.com'); await browser.close();
+```
+
+Also works with Puppeteer: import { launch } from 'cloakbrowser/puppeteer' ([details](https://github.com/CloakHQ/CloakBrowser#puppeteer))
+
+```
+import { launch } from 'cloakbrowser/puppeteer'
+```
+
+## Install
+Python:
+
+```
+pip install cloakbrowser
+```
+
+JavaScript / Node.js:
+
+```
+# With Playwright npm install cloakbrowser playwright-core # With Puppeteer npm install cloakbrowser puppeteer-core
+```
+
+On first run, the stealth Chromium binary is automatically downloaded (~200MB, cached locally).
+Optional: Auto-detect timezone/locale from proxy IP:
+
+```
+pip install cloakbrowser[geoip]
+```
+
+Migrating from Playwright? One-line change:
+
+```
+- from playwright.sync_api import sync_playwright - pw = sync_playwright().start() - browser = pw.chromium.launch() + from cloakbrowser import launch + browser = launch() page = browser.new_page() page.goto("https://example.com") # ... rest of your code works unchanged
+```
+
+⭐ Star to show support — [Watch releases](https://github.com/CloakHQ/CloakBrowser/subscription) to get notified when new builds drop.
+
+## Browser Profile Manager
+Self-hosted alternative to Multilogin, GoLogin, and AdsPower. Create browser profiles with unique fingerprints, proxies, and persistent sessions. Launch and interact with them in your browser via noVNC.
+
+```
+docker run -p 8080:8080 -v cloakprofiles:/data cloakhq/cloakbrowser-manager
+```
+
+Open [http://localhost:8080](http://localhost:8080). Create a profile. Click Launch. Done.
+→ [CloakBrowser Manager](https://github.com/CloakHQ/CloakBrowser-Manager) — free, open source (MIT)
+
+## Latest: v0.3.25 (Chromium 146.0.7680.177.3)
+- launch_context_async() — async counterpart to launch_context(). Forwards kwargs to browser.new_context() for storage_state, permissions, extra_http_headers without a persistent profile folder.
+- JS contextOptions escape hatch — forward arbitrary options (including storageState) to Playwright's newContext() from launchContext() / launchPersistentContext().
+- Native SOCKS5 proxy — proxy="socks5://user:pass@host:port" works directly in all launch functions, Python + JS. QUIC/HTTP3 tunnels through SOCKS5 via UDP ASSOCIATE.
+- Chromium 146 upgrade — rebased all patches from 145.0.7632.x to 146.0.7680.177
+- 57 fingerprint patches — additional detection-vector coverage (WebAuthn, AAC audio, window position) and WebGL/canvas consistency fixes
+- WebRTC IP spoofing — --fingerprint-webrtc-ip=auto resolves your proxy's exit IP and spoofs WebRTC ICE candidates. Auto-injected when using geoip=True (no extra network call)
+- Proxy signal removal — DNS/connect/SSL timing zeroed, proxy cache headers stripped, Proxy-Connection header leak removed
+- cloakserve CDP multiplexer — rewritten as a multi-connection CDP proxy with per-connection fingerprint seeds
+- Humanize CDP isolation — keyboard events now use isolated worlds and trusted dispatch for better behavioral stealth
+- humanize=True — one flag makes all mouse, keyboard, and scroll interactions behave like a real user. Bézier curves, per-character typing, realistic scroll patterns
+- Stealthy with zero flags — binary auto-generates a random fingerprint seed at startup. No configuration required
+- Timezone & locale from proxy IP — launch(proxy="...", geoip=True) auto-detects timezone and locale
+- Persistent profiles — launch_persistent_context() keeps cookies and localStorage across sessions, bypasses incognito detection
+
+```
+launch_context_async()
+```
+
+
+```
+launch_context()
+```
+
+
+```
+browser.new_context()
+```
+
+
+```
+storage_state
+```
+
+
+```
+permissions
+```
+
+
+```
+extra_http_headers
+```
+
+
+```
+contextOptions
+```
+
+
+```
+storageState
+```
+
+
+```
+newContext()
+```
+
+
+```
+launchContext()
+```
+
+
+```
+launchPersistentContext()
+```
+
+
+```
+proxy="socks5://user:pass@host:port"
+```
+
+
+```
+--fingerprint-webrtc-ip=auto
+```
+
+
+```
+geoip=True
+```
+
+
+```
+cloakserve
+```
+
+
+```
+humanize=True
+```
+
+
+```
+launch(proxy="...", geoip=True)
+```
+
+
+```
+launch_persistent_context()
+```
+
+See the full [CHANGELOG.md](https://github.com/CloakHQ/CloakBrowser/blob/main/CHANGELOG.md) for details.
+
+## Why CloakBrowser?
+- Config-level patches break — playwright-stealth, undetected-chromedriver, and puppeteer-extra inject JavaScript or tweak flags. Every Chrome update breaks them. Antibot systems detect the patches themselves.
+- CloakBrowser patches Chromium source code — fingerprints are modified at the C++ level, compiled into the binary. Detection sites see a real browser because it is a real browser.
+- Source-level stealth — C++ patches handle fingerprints (GPU, screen, UA, hardware reporting) at the binary level. No JavaScript injection, no config-level hacks. Most stealth tools only patch at the surface.
+- Same behavior everywhere — works identically local, in Docker, and on VPS. No environment-specific patches or config needed.
+- Works with AI agents and automation frameworks — drop-in stealth for browser-use, Crawl4AI, Scrapling, Stagehand, LangChain, Selenium, and more. See [integrations](https://github.com/CloakHQ/CloakBrowser#framework-integrations).
+
+```
+playwright-stealth
+```
+
+
+```
+undetected-chromedriver
+```
+
+
+```
+puppeteer-extra
+```
+
+[integrations](https://github.com/CloakHQ/CloakBrowser#framework-integrations)
+CloakBrowser doesn't solve CAPTCHAs — it prevents them from appearing. No CAPTCHA-solving services, no proxy rotation built in — bring your own proxies, use the Playwright API you already know.
+
+## Test Results
+All tests verified against live detection services. Last tested: Apr 2026 (Chromium 146).
+
+```
+isBot: false
+```
+
+
+```
+navigator.webdriver
+```
+
+
+```
+true
+```
+
+
+```
+false
+```
+
+
+```
+navigator.plugins.length
+```
+
+
+```
+window.chrome
+```
+
+
+```
+undefined
+```
+
+
+```
+object
+```
+
+
+```
+HeadlessChrome
+```
+
+
+```
+Chrome/146.0.0.0
+```
+
+
+```
+isAutomatedWithCDP: false
+```
+
+### Proof
+
+https://camo.githubusercontent.com/feded3374c1c5ed60ddf62fa0f69588539c77d1395918682716fffc46b181354/68747470733a2f2f692e696d6775722e636f6d2f68764951794d762e706e67 reCAPTCHA v3 score 0.9 — server-side verified (human-level)
+https://camo.githubusercontent.com/63c5bf6299894c50429329210d34d1d570d124b2bf1be567e9b53e50293826cb/68747470733a2f2f692e696d6775722e636f6d2f714d49526668712e706e67 Cloudflare Turnstile non-interactive challenge — auto-resolved
+https://camo.githubusercontent.com/b0021eb94d49a0844538b66d4ac8d0f5b6d9402225160b689d474473a6418555/68747470733a2f2f692e696d6775722e636f6d2f505273773672542e706e67 BrowserScan bot detection — NORMAL (4/4 checks passed)
+https://camo.githubusercontent.com/e5ae2119c02c77cea372a199e10694620ad50a7b0d1e0b4fa9d4a2632f9ff3c3/68747470733a2f2f692e696d6775722e636f6d2f396e32433774752e706e67 FingerprintJS web-scraping demo — data served, not blocked
+https://camo.githubusercontent.com/9dd7d951c691cae639bb7ce70e618d8642354c7d3c2e2b8fd770ec7e0688195f/68747470733a2f2f692e696d6775722e636f6d2f7372436346744b2e706e67 deviceandbrowserinfo.com behavioral bot detection — "You are human!" with humanize=True (24/24 signals passed)
+
+## How It Works
+
+CloakBrowser is a thin wrapper (Python + JavaScript) around a custom-built Chromium binary:
+1. You install → pip install cloakbrowser or npm install cloakbrowser
+2. First launch → binary auto-downloads for your platform (Chromium 146)
+3. Every launch → Playwright or Puppeteer starts with our binary + stealth args
+4. You write code → standard Playwright/Puppeteer API, nothing new to learn
+
+```
+pip install cloakbrowser
+```
+
+
+```
+npm install cloakbrowser
+```
+
+The binary includes 49 source-level patches covering canvas, WebGL, audio, fonts, GPU, screen properties, WebRTC, network timing, hardware reporting, automation signal removal, and CDP input behavior mimicking.
+These are compiled into the Chromium binary — not injected via JavaScript, not set via flags.
+Binary downloads are verified with SHA-256 checksums to ensure integrity.
+
+### launch()
+```
+launch()
+```
+
+
+```
+from cloakbrowser import launch # Basic — headless, default stealth config browser = launch() # Headed mode (see the browser window) browser = launch(headless=False) # With proxy (HTTP or SOCKS5) browser = launch(proxy="http://user:pass@proxy:8080") browser = launch(proxy="socks5://user:pass@proxy:1080") # With proxy dict (bypass, separate auth fields) browser = launch(proxy={"server": "http://proxy:8080", "bypass": ".google.com", "username": "user", "password": "pass"}) # With extra Chrome args browser = launch(args=["--disable-gpu"]) # With timezone and locale (sets binary flags — no detectable CDP emulation) browser = launch(timezone="America/New_York", locale="en-US") # Auto-detect timezone/locale from proxy IP (requires: pip install cloakbrowser[geoip]) # Also auto-injects --fingerprint-webrtc-ip to prevent WebRTC IP leaks (no extra cost) # Note: makes HTTP calls through your proxy to resolve exit IP (ipify.org, checkip.amazonaws.com) browser = launch(proxy="http://proxy:8080", geoip=True) # Explicit timezone/locale always win over auto-detection browser = launch(proxy="http://proxy:8080", geoip=True, timezone="Europe/London") # WebRTC IP spoofing only (no geoip dep needed — resolves exit IP via HTTP call through proxy) browser = launch(proxy="http://proxy:8080", args=["--fingerprint-webrtc-ip=auto"]) # Explicit WebRTC IP (no network call) browser = launch(proxy="http://proxy:8080", args=["--fingerprint-webrtc-ip=1.2.3.4"]) # Human-like mouse, keyboard, and scroll behavior browser = launch(humanize=True) # With slower, more deliberate movements browser = launch(humanize=True, human_preset="careful") # Without default stealth args (bring your own fingerprint flags) browser = launch(stealth_args=False, args=["--fingerprint=12345"])
+```
+
+Returns a standard Playwright Browser object. All Playwright methods work: new_page(), new_context(), close(), etc.
+
+```
+Browser
+```
+
+
+```
+new_page()
+```
+
+
+```
+new_context()
+```
+
+
+```
+close()
+```
+
+### launch_async()
+```
+launch_async()
+```
+
+
+```
+import asyncio from cloakbrowser import launch_async async def main(): browser = await launch_async() page = await browser.new_page() await page.goto("https://example.com") print(await page.title()) await browser.close() asyncio.run(main())
+```
+
+### launch_context()
+```
+launch_context()
+```
+
+Convenience function that creates browser + context in one call with user agent, viewport, locale, and timezone:
+
+```
+from cloakbrowser import launch_context context = launch_context( user_agent="Custom UA", viewport={"width": 1920, "height": 1080}, locale="en-US", timezone="America/New_York", ) page = context.new_page() page.goto("https://protected-site.com") context.close()
+```
+
+Extra kwargs are forwarded to Playwright's browser.new_context() — use this for storage_state, permissions, extra_http_headers, etc. without needing a persistent profile folder:
+
+```
+browser.new_context()
+```
+
+
+```
+storage_state
+```
+
+
+```
+permissions
+```
+
+
+```
+extra_http_headers
+```
+
+
+```
+from cloakbrowser import launch_context # Restore a saved session (cookies, localStorage) from a JSON file context = launch_context(storage_state="state.json") page = context.new_page() page.goto("https://example.com") # Save state back for next run context.storage_state(path="state.json") context.close()
+```
+
+### launch_context_async()
+```
+launch_context_async()
+```
+
+Async counterpart to launch_context(). Same signature and kwargs forwarding:
+
+```
+launch_context()
+```
+
+
+```
+import asyncio from cloakbrowser import launch_context_async async def main(): ctx = await launch_context_async(storage_state="state.json") page = await ctx.new_page() await page.goto("https://example.com") await ctx.storage_state(path="state.json") await ctx.close() asyncio.run(main())
+```
+
+### launch_persistent_context()
+```
+launch_persistent_context()
+```
+
+Same as launch_context(), but with a persistent user profile. Cookies, localStorage, and cache persist across sessions.
+
+```
+launch_context()
+```
+
+Use this when you need to:
+- Stay logged in across runs (cookies/sessions survive restarts)
+- Bypass incognito detection (some sites flag empty, ephemeral profiles)
+- Load Chrome extensions (extensions only work from a real user data dir)
+- Build natural browsing history (cached fonts, service workers, IndexedDB accumulate over time, making the profile look more realistic)
+
+```
+from cloakbrowser import launch_persistent_context # First run — creates the profile ctx = launch_persistent_context("./my-profile", headless=False) page = ctx.new_page() page.goto("https://protected-site.com") ctx.close() # profile saved # Next run — cookies, localStorage restored automatically ctx = launch_persistent_context("./my-profile", headless=False)
+```
+
+Supports all the same options as launch_context(): proxy, user_agent, viewport, locale, timezone, color_scheme, geoip.
+
+```
+launch_context()
+```
+
+
+```
+proxy
+```
+
+
+```
+user_agent
+```
+
+
+```
+viewport
+```
+
+
+```
+locale
+```
+
+
+```
+timezone
+```
+
+
+```
+color_scheme
+```
+
+
+```
+geoip
+```
+
+Async version: launch_persistent_context_async().
+
+```
+launch_persistent_context_async()
+```
+
+Storage quota and detection tradeoff: By default, the binary normalizes storage quota to pass FingerprintJS, which blocks persistent contexts that report non-incognito quota values. This means detection services that penalize incognito mode (like BrowserScan's notPrivate check, -10 points) will still flag it. If your target site penalizes incognito but doesn't use FingerprintJS, set a higher quota to appear as a regular profile:
+
+```
+notPrivate
+```
+
+
+```
+ctx = launch_persistent_context("./my-profile", args=["--fingerprint-storage-quota=5000"])
+```
+
+
+```
+notPrivate
+```
+
+
+```
+--fingerprint-storage-quota=5000
+```
+
+### CLI
+Pre-download the binary or check installation status from the command line:
+
+```
+python -m cloakbrowser install # Download binary with progress output python -m cloakbrowser info # Show version, path, platform python -m cloakbrowser update # Check for and download newer binary python -m cloakbrowser clear-cache # Remove cached binaries
+```
+
+### Utility Functions
+```
+from cloakbrowser import binary_info, clear_cache, ensure_binary # Check binary installation status print(binary_info()) # {'version': '146.0.7680.177.3', 'platform': 'linux-x64', 'installed': True, ...} # Force re-download clear_cache() # Pre-download binary (e.g., during Docker build) ensure_binary()
+```
+
+## JavaScript / Node.js API
+
+CloakBrowser ships a TypeScript package with full type definitions. Choose Playwright or Puppeteer — same stealth binary underneath.
+
+### Playwright (default)
+```
+import { launch, launchContext, launchPersistentContext } from 'cloakbrowser'; // Basic const browser = await launch(); // With options const browser = await launch({ headless: false, proxy: 'http://user:pass@proxy:8080', args: ['--fingerprint=12345'], timezone: 'America/New_York', locale: 'en-US', humanize: true, }); // Convenience: browser + context in one call const context = await launchContext({ userAgent: 'Custom UA', viewport: { width: 1920, height: 1080 }, locale: 'en-US', timezone: 'America/New_York', }); const page = await context.newPage(); // Persistent profile — cookies/localStorage survive restarts, avoids incognito detection const ctx = await launchPersistentContext({ userDataDir: './chrome-profile', headless: false, proxy: 'http://user:pass@proxy:8080', });
+```
+
+Note: Each example above is standalone — not meant to run as one block.
+All Python options work in JS: stealthArgs: false to disable defaults, geoip: true to auto-detect timezone/locale from proxy IP.
+
+```
+stealthArgs: false
+```
+
+
+```
+geoip: true
+```
+
+### Puppeteer
+Note: The Playwright wrapper is recommended for sites with reCAPTCHA Enterprise. Puppeteer's CDP protocol leaks automation signals that reCAPTCHA Enterprise can detect, causing intermittent 403 errors. This is a known Puppeteer limitation, not specific to CloakBrowser. Use Playwright for best results.
+
+```
+import { launch } from 'cloakbrowser/puppeteer'; const browser = await launch({ headless: true }); const page = await browser.newPage(); await page.goto('https://example.com'); await browser.close();
+```
+
+### Utility Functions (JS)
+```
+import { ensureBinary, clearCache, binaryInfo } from 'cloakbrowser'; // Pre-download binary (e.g., during Docker build) await ensureBinary(); // Check installation status console.log(binaryInfo()); // Force re-download clearCache();
+```
+
+## Human Behavior
+Pass humanize=True to make all mouse, keyboard, and scroll interactions indistinguishable from real users. All Playwright calls (page.click(), page.fill(), page.type(), page.mouse.*, page.keyboard.*, Locator API) and Puppeteer calls (page.click(), page.type(), page.mouse.*, page.keyboard.*, ElementHandle API) are automatically replaced with human-like equivalents. No code changes needed.
+
+```
+humanize=True
+```
+
+
+```
+page.click()
+```
+
+
+```
+page.fill()
+```
+
+
+```
+page.type()
+```
+
+
+```
+page.mouse.*
+```
+
+
+```
+page.keyboard.*
+```
+
+
+```
+page.click()
+```
+
+
+```
+page.type()
+```
+
+
+```
+page.mouse.*
+```
+
+
+```
+page.keyboard.*
+```
+
+
+```
+browser = launch(humanize=True) page = browser.new_page() page.goto("https://example.com") page.locator("#email").fill("user@example.com") # per-character timing, thinking pauses page.locator("button[type=submit]").click() # Bézier curve, realistic aim point
+```
+
+
+```
+// Playwright import { launch } from 'cloakbrowser'; const browser = await launch({ humanize: true });
+```
+
+
+```
+// Puppeteer import { launch } from 'cloakbrowser/puppeteer'; const browser = await launch({ humanize: true });
+```
+
+What changes:
+
+```
+humanize=True
+```
+
+
+```
+fill()
+```
+
+Presets — default (normal speed) or careful (slower, more deliberate, idle micro-movements between actions):
+
+```
+default
+```
+
+
+```
+careful
+```
+
+
+```
+browser = launch(humanize=True, human_preset="careful")
+```
+
+
+```
+const browser = await launch({ humanize: true, humanPreset: 'careful' });
+```
+
+Custom config — override any parameter:
+
+```
+browser = launch(humanize=True, human_config={ "mistype_chance": 0.05, # 5% typo rate with self-correction "typing_delay": 100, # slower typing (ms per character) "idle_between_actions": True, # micro-movements between clicks "idle_between_duration": [0.3, 0.8], # idle duration range (seconds) })
+```
+
+
+```
+const browser = await launch({ humanize: true, humanConfig: { mistype_chance: 0.05, typing_delay: 100, idle_between_actions: true, idle_between_duration: [0.3, 0.8], } });
+```
+
+Access the original un-patched Playwright page at page._original if you need raw speed for a specific call.
+
+```
+page._original
+```
+
+Note (Playwright): Always use page.click(selector), page.type(selector, text), page.hover(selector), or page.locator(selector).* — these go through the full humanize pipeline. Avoid page.query_selector() — ElementHandle objects bypass all patches, so mouse movement teleports, keyboard events fire without timing, and scroll has no human curve.
+
+```
+page.click(selector)
+```
+
+
+```
+page.type(selector, text)
+```
+
+
+```
+page.hover(selector)
+```
+
+
+```
+page.locator(selector).*
+```
+
+
+```
+page.query_selector()
+```
+
+
+```
+ElementHandle
+```
+
+Note (Puppeteer): Both selector-based methods (page.click(), page.type()) and ElementHandle methods (el.click(), el.type()) are fully humanized. page.$(), page.$$(), and page.waitForSelector() return patched handles automatically.
+
+```
+page.click()
+```
+
+
+```
+page.type()
+```
+
+
+```
+el.click()
+```
+
+
+```
+el.type()
+```
+
+
+```
+page.$()
+```
+
+
+```
+page.$$()
+```
+
+
+```
+page.waitForSelector()
+```
+
+Contributed by [@evelaa123](https://github.com/evelaa123) — full Playwright and Puppeteer API coverage.
+
+## Configuration
+```
+CLOAKBROWSER_BINARY_PATH
+```
+
+
+```
+CLOAKBROWSER_CACHE_DIR
+```
+
+
+```
+~/.cloakbrowser
+```
+
+
+```
+CLOAKBROWSER_DOWNLOAD_URL
+```
+
+
+```
+cloakbrowser.dev
+```
+
+
+```
+CLOAKBROWSER_AUTO_UPDATE
+```
+
+
+```
+true
+```
+
+
+```
+false
+```
+
+
+```
+CLOAKBROWSER_SKIP_CHECKSUM
+```
+
+
+```
+false
+```
+
+
+```
+true
+```
+
+## Fingerprint Management
+
+The binary is stealthy by default — no flags needed. It auto-generates a random fingerprint seed at startup and spoofs all detectable values (GPU, hardware specs, screen dimensions, canvas, WebGL, audio, fonts). Every launch produces a fresh, coherent identity.
+How fingerprinting works:
+
+```
+--fingerprint=seed
+```
+
+
+```
+--fingerprint=seed
+```
+
+The binary detects its platform at compile time — a macOS binary reports as macOS with Apple GPU, a Linux binary reports as Linux with NVIDIA GPU. The wrapper overrides this on Linux by passing --fingerprint-platform=windows, so sessions appear as Windows desktops (more common fingerprint, harder to cluster). Use --fingerprint-platform for cross-platform spoofing when running the binary directly.
+
+```
+--fingerprint-platform=windows
+```
+
+
+```
+--fingerprint-platform
+```
+
+Tip: Use a fixed seed when revisiting the same site. A random seed makes every session look like a different device — which can be suspicious when hitting the same site repeatedly from the same IP. For reCAPTCHA v3 Enterprise and similar scoring systems, a fixed seed produces a consistent fingerprint across sessions, making you look like a returning visitor:
+
+```
+browser = launch(args=["--fingerprint=12345"])
+```
+
+
+```
+const browser = await launch({ args: ['--fingerprint=12345'] });
+```
+
+### Default Fingerprint
+Every launch() call sets these automatically. The wrapper applies platform-aware defaults — on Linux it spoofs as Windows for a more common fingerprint, on macOS it runs as a native Mac browser:
+
+```
+launch()
+```
+
+
+```
+--fingerprint
+```
+
+
+```
+--fingerprint-platform
+```
+
+
+```
+windows
+```
+
+
+```
+macos
+```
+
+
+```
+navigator.platform
+```
+
+The binary auto-generates everything else from the seed: GPU, hardware concurrency, device memory, and screen dimensions. Each seed produces a unique, consistent fingerprint. Override with explicit flags if needed.
+Using the binary directly? It works out of the box with zero flags -- the binary auto-spoofs everything. Pass --fingerprint=seed for a persistent identity, or use explicit flags like --fingerprint-gpu-renderer to override any auto-generated value.
+
+```
+--fingerprint=seed
+```
+
+
+```
+--fingerprint-gpu-renderer
+```
+
+### Additional Flags
+Supported by the binary but not set by default — pass via args to customize:
+
+```
+args
+```
+
+
+```
+--fingerprint-gpu-vendor
+```
+
+
+```
+UNMASKED_VENDOR_WEBGL
+```
+
+
+```
+--fingerprint-gpu-renderer
+```
+
+
+```
+UNMASKED_RENDERER_WEBGL
+```
+
+
+```
+--fingerprint-hardware-concurrency
+```
+
+
+```
+navigator.hardwareConcurrency
+```
+
+
+```
+8
+```
+
+
+```
+--fingerprint-device-memory
+```
+
+
+```
+navigator.deviceMemory
+```
+
+
+```
+8
+```
+
+
+```
+--fingerprint-screen-width
+```
+
+
+```
+1920
+```
+
+
+```
+1440
+```
+
+
+```
+--fingerprint-screen-height
+```
+
+
+```
+1080
+```
+
+
+```
+900
+```
+
+
+```
+--fingerprint-brand
+```
+
+
+```
+Chrome
+```
+
+
+```
+Edge
+```
+
+
+```
+Opera
+```
+
+
+```
+Vivaldi
+```
+
+
+```
+--fingerprint-brand-version
+```
+
+
+```
+--fingerprint-platform-version
+```
+
+
+```
+--fingerprint-location
+```
+
+
+```
+--fingerprint-timezone
+```
+
+
+```
+America/New_York
+```
+
+
+```
+--fingerprint-locale
+```
+
+
+```
+en-US
+```
+
+
+```
+--fingerprint-storage-quota
+```
+
+
+```
+storage.estimate()
+```
+
+
+```
+storageBuckets
+```
+
+
+```
+--fingerprint
+```
+
+
+```
+--fingerprint-taskbar-height
+```
+
+
+```
+--fingerprint-fonts-dir
+```
+
+
+```
+--fingerprint-webrtc-ip
+```
+
+
+```
+auto
+```
+
+
+```
+geoip=True
+```
+
+
+```
+--fingerprint-noise=false
+```
+
+
+```
+--enable-blink-features=FakeShadowRoot
+```
+
+Note: All stealth tests were verified with the default fingerprint config above. Changing these flags may affect detection results — test your configuration before using in production.
+
+### Examples
+```
+# Pin a seed for a persistent identity browser = launch(args=["--fingerprint=42069"]) # Full control — disable defaults, set everything yourself browser = launch(stealth_args=False, args=[ "--fingerprint=42069", "--fingerprint-platform=windows", ]) # Override GPU to look like a specific machine browser = launch(args=[ "--fingerprint-gpu-vendor=Intel Inc.", "--fingerprint-gpu-renderer=Intel Iris OpenGL Engine", ])
+```
+
+## Examples
+
+Python — see [examples/](https://github.com/CloakHQ/CloakBrowser/blob/main/examples):
+
+```
+examples/
+```
+
+- [basic.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/basic.py) — Launch and load a page
+- [persistent_context.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/persistent_context.py) — Persistent profile with cookie/localStorage persistence
+- [recaptcha_score.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/recaptcha_score.py) — Check your reCAPTCHA v3 score
+- [stealth_test.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/stealth_test.py) — Run against 6 detection sites
+- [fingerprint_scan_test.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/fingerprint_scan_test.py) — Test against fingerprint-scan.com and CreepJS
+[basic.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/basic.py)
+
+```
+basic.py
+```
+
+[persistent_context.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/persistent_context.py)
+
+```
+persistent_context.py
+```
+
+[recaptcha_score.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/recaptcha_score.py)
+
+```
+recaptcha_score.py
+```
+
+[stealth_test.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/stealth_test.py)
+
+```
+stealth_test.py
+```
+
+[fingerprint_scan_test.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/fingerprint_scan_test.py)
+
+```
+fingerprint_scan_test.py
+```
+
+JavaScript — see [js/examples/](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples):
+
+```
+js/examples/
+```
+
+- [basic-playwright.ts](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples/basic-playwright.ts) — Playwright launch and load
+- [basic-puppeteer.ts](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples/basic-puppeteer.ts) — Puppeteer launch and load
+- [stealth-test.ts](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples/stealth-test.ts) — Run against 6 detection sites
+[basic-playwright.ts](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples/basic-playwright.ts)
+
+```
+basic-playwright.ts
+```
+
+[basic-puppeteer.ts](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples/basic-puppeteer.ts)
+
+```
+basic-puppeteer.ts
+```
+
+[stealth-test.ts](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples/stealth-test.ts)
+
+```
+stealth-test.ts
+```
+
+### Framework Integrations
+CloakBrowser works with any framework that uses Playwright or Chromium:
+
+```
+# Option 1: Framework launches our binary directly (Selenium, Stagehand, UC) from cloakbrowser.download import ensure_binary from cloakbrowser.config import get_default_stealth_args binary_path = ensure_binary() # auto-downloads if needed stealth_args = get_default_stealth_args() # all fingerprint flags # Option 2: CloakBrowser launches first, framework connects via CDP (browser-use, Crawl4AI, Scrapling) from cloakbrowser import launch_async browser = await launch_async(args=["--remote-debugging-port=9242"]) # Connect your framework to http://127.0.0.1:9242 — all stealth flags are set # Note: humanize requires the wrapper (see below)
+```
+
+Humanize over CDP: Stealth fingerprint patches work automatically over CDP, but humanize=True is a wrapper-level feature. If you connect to CloakBrowser via CDP from a separate script, import the patching functions to add humanization:
+
+```
+humanize=True
+```
+
+
+```
+import { patchBrowser, resolveConfig } from 'cloakbrowser/human'; patchBrowser(browser, resolveConfig('default'));
+```
+
+[browser-use](https://github.com/browser-use/browser-use)
+[browser_use_example.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/browser_use_example.py)
+
+```
+browser_use_example.py
+```
+
+[Crawl4AI](https://github.com/unclecode/crawl4ai)
+[crawl4ai_example.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/crawl4ai_example.py)
+
+```
+crawl4ai_example.py
+```
+
+[Crawlee](https://github.com/apify/crawlee-python)
+[crawlee_example.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/crawlee_example.py)
+
+```
+crawlee_example.py
+```
+
+[Scrapling](https://github.com/D4Vinci/Scrapling)
+[scrapling_example.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/scrapling_example.py)
+
+```
+scrapling_example.py
+```
+
+[Stagehand](https://github.com/browserbase/stagehand)
+[stagehand.ts](https://github.com/CloakHQ/CloakBrowser/blob/main/js/examples/stagehand.ts)
+
+```
+stagehand.ts
+```
+
+[LangChain](https://github.com/langchain-ai/langchain)
+[langchain_loader.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/langchain_loader.py)
+
+```
+langchain_loader.py
+```
+
+[Selenium](https://github.com/SeleniumHQ/selenium)
+[selenium_example.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/selenium_example.py)
+
+```
+selenium_example.py
+```
+
+[undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver)
+[undetected_chromedriver.py](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/undetected_chromedriver.py)
+
+```
+undetected_chromedriver.py
+```
+
+[agent-browser](https://github.com/nichochar/agent-browser)
+[agent_browser.sh](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/agent_browser.sh)
+
+```
+agent_browser.sh
+```
+
+### Deployment Integrations
+[AWS Lambda](https://aws.amazon.com/lambda/)
+[aws_lambda/](https://github.com/CloakHQ/CloakBrowser/blob/main/examples/integrations/aws_lambda)
+
+```
+aws_lambda/
+```
+
+## Platforms
+The wrapper auto-downloads the correct binary for your platform.
+macOS first launch: The binary is ad-hoc signed. On first run, macOS Gatekeeper will block it. Right-click the app → Open → click Open in the dialog. This is only needed once.
+
+## Docker
+Pre-built image on Docker Hub — no install, no setup.
+
+### Quick test
+```
+docker run --rm cloakhq/cloakbrowser cloaktest
+```
+
+### Run a script
+```
+# Inline script docker run --rm cloakhq/cloakbrowser python -c " from cloakbrowser import launch browser = launch() page = browser.new_page() page.goto('https://example.com') print(page.title()) browser.close() " # Mount your own script docker run --rm -v ./my_script.py:/app/my_script.py cloakhq/cloakbrowser python my_script.py # With a proxy docker run --rm cloakhq/cloakbrowser python -c " from cloakbrowser import launch browser = launch(proxy='http://user:pass@proxy:8080') page = browser.new_page() page.goto('https://example.com') print(page.title()) browser.close() "
+```
+
+### CDP server mode
+Start a persistent stealth browser and connect to it remotely via Chrome DevTools Protocol:
+
+```
+docker run -d --name cloak -p 127.0.0.1:9222:9222 cloakhq/cloakbrowser cloakserve
+```
+
+Then connect from your host machine:
+
+```
+from playwright.sync_api import sync_playwright pw = sync_playwright().start() browser = pw.chromium.connect_over_cdp("http://localhost:9222") page = browser.new_page() page.goto("https://example.com") print(page.title()) browser.close()
+```
+
+Pass extra flags to the browser:
+
+```
+# With proxy docker run -d --name cloak -p 127.0.0.1:9222:9222 cloakhq/cloakbrowser \ cloakserve --proxy-server=http://proxy:8080 # Headed mode (renders to Xvfb inside container) docker run -d --name cloak -p 127.0.0.1:9222:9222 cloakhq/cloakbrowser \ cloakserve --headless=false
+```
+
+Stop the server:
+
+```
+docker stop cloak && docker rm cloak
+```
+
+Security: CDP gives full control over the browser (execute JS, read pages, access files). The examples bind to 127.0.0.1 so only your machine can connect. Never expose port 9222 to the public internet without additional authentication.
+
+```
+127.0.0.1
+```
+
+### Docker Compose
+```
+services: cloakbrowser: image: cloakhq/cloakbrowser command: cloakserve restart: unless-stopped ports: - "127.0.0.1:9222:9222" healthcheck: test: ["CMD", "curl", "-f", "http://localhost:9222/json/version"] interval: 30s timeout: 5s retries: 3 start_period: 10s
+```
+
+Per-connection fingerprint seeds — run multiple browser identities from a single container. Each unique seed spawns a separate Chrome process with its own fingerprint:
+
+```
+# Each seed gets unique canvas noise, client rects, and other browser signals b1 = pw.chromium.connect_over_cdp("http://localhost:9222?fingerprint=11111") b2 = pw.chromium.connect_over_cdp("http://localhost:9222?fingerprint=22222") # Full identity control via query params b3 = pw.chromium.connect_over_cdp( "http://localhost:9222?fingerprint=33333" "&timezone=Asia/Tokyo&locale=ja-JP&platform=macos" "&hardware-concurrency=4&device-memory=8" ) # Auto-detect timezone/locale from proxy exit IP b4 = pw.chromium.connect_over_cdp( "http://localhost:9222?fingerprint=44444" "&proxy=http://proxy:8080&geoip=true" )
+```
+
+Supported query params: fingerprint, timezone, locale, platform, platform-version, brand, brand-version, gpu-vendor, gpu-renderer, hardware-concurrency, device-memory, screen-width, screen-height, proxy, geoip. Same seed reuses the same process (first connection's params win). No seed = shared default process (backward compatible). Check active processes at GET / (returns JSON with PIDs, ports, and connection counts).
+
+```
+fingerprint
+```
+
+
+```
+timezone
+```
+
+
+```
+locale
+```
+
+
+```
+platform
+```
+
+
+```
+platform-version
+```
+
+
+```
+brand
+```
+
+
+```
+brand-version
+```
+
+
+```
+gpu-vendor
+```
+
+
+```
+gpu-renderer
+```
+
+
+```
+hardware-concurrency
+```
+
+
+```
+device-memory
+```
+
+
+```
+screen-width
+```
+
+
+```
+screen-height
+```
+
+
+```
+proxy
+```
+
+
+```
+geoip
+```
+
+
+```
+GET /
+```
+
+Persistent profiles — mount a volume to keep cookies and sessions across container restarts:
+
+```
+docker run --rm -v ./my-profile:/profile cloakhq/cloakbrowser python -c " from cloakbrowser import launch_persistent_context ctx = launch_persistent_context('/profile') page = ctx.new_page() page.goto('https://example.com') ctx.close() "
+```
+
+Run again with the same volume — cookies, localStorage, and cache are restored automatically.
+Resource usage: ~190MB RAM idle, ~280MB with 3 tabs. ~30MB per additional tab.
+
+### Extend with your own image
+
+```
+FROM cloakhq/cloakbrowser COPY your_script.py /app/ CMD ["python", "your_script.py"]
+```
+
+Building your own image from pip — use python -m cloakbrowser install to download the binary during build with visible progress:
+
+```
+python -m cloakbrowser install
+```
+
+
+```
+FROM python:3.12-slim RUN pip install cloakbrowser && python -m cloakbrowser install COPY your_script.py /app/ CMD ["python", "/app/your_script.py"]
+```
+
+Building from source — a [Dockerfile](https://github.com/CloakHQ/CloakBrowser/blob/main/Dockerfile) is also included if you prefer to build your own image:
+
+```
+Dockerfile
+```
+
+
+```
+docker build -t cloakbrowser .
+```
+
+CloakBrowser works identically local, in Docker, and on VPS. No environment-specific config needed.
+Note: If you run CloakBrowser inside a web server with uvloop (e.g., uvicorn[standard]), use --loop asyncio to avoid subprocess pipe hangs.
+
+```
+uvicorn[standard]
+```
+
+
+```
+--loop asyncio
+```
+
+### Still getting blocked on aggressive sites (DataDome, Turnstile)?
+Some sites detect headless mode even with our C++ patches. Run in headed mode with a virtual display:
+
+```
+# Install Xvfb (virtual framebuffer) sudo apt install xvfb # Start virtual display Xvfb :99 -screen 0 1920x1080x24 & export DISPLAY=:99
+```
+
+
+```
+from cloakbrowser import launch # Headed mode + residential proxy for maximum stealth browser = launch(headless=False, proxy="http://your-residential-proxy:port") page = browser.new_page() page.goto("https://heavily-protected-site.com") # passes DataDome, etc. browser.close()
+```
+
+This runs a real headed browser rendered on a virtual display — no physical monitor needed. Combine with the recommended config below for maximum stealth.
+
+### Recommended config for anti-bot sites
+Most blocks come from missing one of these three things, not from browser fingerprint detection:
+
+```
+browser = launch( proxy="http://your-residential-proxy:port", # residential IP — datacenter IPs get blocked by reputation alone geoip=True, # matches timezone + locale to proxy exit IP (without this: UTC + en-US = bot signal) headless=False, # headed mode — some sites detect headless even with C++ patches humanize=True, # human-like mouse, keyboard, scroll behavior )
+```
+
+
+```
+const browser = await launch({ proxy: 'http://your-residential-proxy:port', geoip: true, headless: false, humanize: true, });
+```
+
+If your proxy supports SOCKS5, use it for better compatibility — SOCKS5 tunnels raw TCP, avoiding HTTP CONNECT issues that some proxies have with HTTP/2:
+
+```
+browser = launch(proxy="socks5://user:pass@proxy:1080", geoip=True, headless=False, humanize=True)
+```
+
+If you're still blocked after this, the issue is almost always IP reputation — try a different proxy region or test from a home ISP to confirm the browser itself is clean.
+
+### Sites challenge fresh sessions but work after first visit
+Some sites challenge first-time visitors with no cookies over HTTP/2. This affects all Chromium browsers, not just CloakBrowser. Use a persistent profile to warm up cookies once, then reuse across sessions:
+
+```
+from cloakbrowser import launch_persistent_context # First run: warm up with --disable-http2 ctx = launch_persistent_context("./profile", args=["--disable-http2"]) page = ctx.new_page() page.goto("https://example.com") # warms up cookies ctx.close() # Future runs — no --disable-http2 needed ctx = launch_persistent_context("./profile") page = ctx.new_page() page.goto("https://example.com") # passes with saved cookies
+```
+
+
+```
+import { launchPersistentContext } from 'cloakbrowser'; // First run: warm up with --disable-http2 let ctx = await launchPersistentContext({ userDataDir: './profile', args: ['--disable-http2'] }); let page = await ctx.newPage(); await page.goto('https://example.com'); await ctx.close(); // Future runs — no --disable-http2 needed ctx = await launchPersistentContext({ userDataDir: './profile' });
+```
+
+For stateless/ephemeral use cases, launch(args=["--disable-http2"]) forces HTTP/1.1 which bypasses the check. Only use this flag for sites that require it — most work fine with HTTP/2. If your proxy supports SOCKS5, use proxy="socks5://user:pass@host:port" instead — SOCKS5 bypasses HTTP CONNECT entirely.
+
+```
+launch(args=["--disable-http2"])
+```
+
+
+```
+proxy="socks5://user:pass@host:port"
+```
+
+### Something not working? Make sure you're on the latest version
+Older versions may use outdated stealth args or download an older binary:
+
+```
+pip install -U cloakbrowser # Python npm install cloakbrowser@latest # JavaScript docker pull cloakhq/cloakbrowser:latest # Docker
+```
+
+### Binary download fails / timeout
+Set a custom download URL or use a local binary:
+
+```
+export CLOAKBROWSER_BINARY_PATH=/path/to/your/chrome
+```
+
+### New update broke something? Roll back to the previous version
+Install a specific wrapper version to downgrade both the wrapper and the binary it downloads:
+
+```
+pip install cloakbrowser==0.3.21 # Python npm install cloakbrowser@0.3.21 # JavaScript docker pull cloakhq/cloakbrowser:0.3.21 # Docker
+```
+
+Each wrapper version pins its own binary version, so downgrading the wrapper automatically gets you the matching binary on next launch.
+
+### macOS: "App is damaged" or Gatekeeper blocks launch
+The binary is ad-hoc signed. macOS quarantines downloaded files. Run once to clear it:
+
+```
+xattr -cr ~/.cloakbrowser/chromium-*/Chromium.app
+```
+
+### "playwright install" vs CloakBrowser binary
+You do NOT need playwright install chromium. CloakBrowser downloads its own binary. You only need Playwright's system deps:
+
+```
+playwright install chromium
+```
+
+
+```
+playwright install-deps chromium
+```
+
+### macOS: Blocked on some sites that pass on Linux
+The macOS fingerprint profile has known inconsistencies that aggressive bot detection catches. If a site blocks you on macOS but works on Linux, switch to a Windows fingerprint profile by passing stealth_args=False and manually setting --fingerprint-platform=windows with matching GPU flags (see [Fingerprint Management](https://github.com/CloakHQ/CloakBrowser#fingerprint-management) for the full flag list).
+
+```
+stealth_args=False
+```
+
+
+```
+--fingerprint-platform=windows
+```
+
+### Site detects incognito / private browsing mode
+By default, launch() opens an incognito context. Some sites penalize this. Use launch_persistent_context() to get a real profile with cookie persistence:
+
+```
+launch()
+```
+
+
+```
+launch_persistent_context()
+```
+
+
+```
+from cloakbrowser import launch_persistent_context ctx = launch_persistent_context("./my-profile", headless=False)
+```
+
+If the site still flags incognito, raise the storage quota to appear as a regular browsing session. See the [storage quota tradeoff](https://github.com/CloakHQ/CloakBrowser#launch_persistent_context) for details on how this affects different detection services.
+
+### reCAPTCHA v3 scores are low (0.1–0.3)
+Avoid page.wait_for_timeout() — it sends CDP protocol commands that reCAPTCHA detects. Use native sleep instead:
+
+```
+page.wait_for_timeout()
+```
+
+
+```
+# Bad — sends CDP commands, reCAPTCHA detects this page.wait_for_timeout(3000) # Good — invisible to the browser import time time.sleep(3)
+```
+
+
+```
+// Bad — sends CDP commands await page.waitForTimeout(3000); // Good — invisible to the browser await new Promise(r => setTimeout(r, 3000));
+```
+
+Other tips for maximizing reCAPTCHA scores:
+- Try the Patchright backend — suppresses additional CDP automation signals at the Playwright protocol layer. Install with pip install cloakbrowser[patchright], then use launch(backend="patchright") or set CLOAKBROWSER_BACKEND=patchright globally. Note: Patchright breaks proxy auth and add_init_script — only use it if you're still seeing low scores after trying the steps above
+- Use Playwright, not Puppeteer — Puppeteer sends more CDP protocol traffic that reCAPTCHA detects ([details](https://github.com/CloakHQ/CloakBrowser#puppeteer))
+- Use residential proxies — datacenter IPs are flagged by IP reputation, not browser fingerprint
+- Spend 15+ seconds on the page before triggering reCAPTCHA — short visits score lower
+- Space out requests — back-to-back grecaptcha.execute() calls from the same session get penalized. Wait 30+ seconds between pages with reCAPTCHA
+- Use a fixed fingerprint seed for consistent device identity across sessions (see [Fingerprint Management](https://github.com/CloakHQ/CloakBrowser#fingerprint-management))
+- Use page.type() instead of page.fill() for form filling — fill() sets values directly without keyboard events, which reCAPTCHA's behavioral analysis flags. type() with a delay simulates real keystrokes:
+page.type("#email", "user@example.com", delay=50)
+
+- Minimize page.evaluate() calls before the reCAPTCHA check fires — each one sends CDP traffic
+
+```
+pip install cloakbrowser[patchright]
+```
+
+
+```
+launch(backend="patchright")
+```
+
+
+```
+CLOAKBROWSER_BACKEND=patchright
+```
+
+
+```
+add_init_script
+```
+
+[details](https://github.com/CloakHQ/CloakBrowser#puppeteer)
+
+```
+grecaptcha.execute()
+```
+
+[Fingerprint Management](https://github.com/CloakHQ/CloakBrowser#fingerprint-management)
+
+```
+page.type()
+```
+
+
+```
+page.fill()
+```
+
+
+```
+fill()
+```
+
+
+```
+type()
+```
+
+
+```
+page.type("#email", "user@example.com", delay=50)
+```
+
+
+```
+page.evaluate()
+```
+
+## FAQ
+Q: Is this legal? A: CloakBrowser is a browser built on open-source Chromium. We do not condone illegal use. Automating systems without authorization, credential stuffing, and account creation abuse are expressly prohibited. See [BINARY-LICENSE.md](https://github.com/CloakHQ/CloakBrowser/blob/main/BINARY-LICENSE.md) for full terms.
+Q: How is this different from Camoufox? A: Camoufox patches Firefox. We patch Chromium. Chromium means native Playwright support, larger ecosystem, and TLS fingerprints that match real Chrome. Camoufox returned in early 2026 but is in unstable beta — CloakBrowser is production-ready.
+Q: Will detection sites eventually catch this? A: Possibly. Bot detection is an arms race. Source-level patches are harder to detect than config-level patches, but not impossible. We actively monitor and update when detection evolves.
+Q: Can I use my own proxy? A: Yes. Pass proxy="http://user:pass@host:port" or proxy="socks5://user:pass@host:port" to launch(). Both HTTP and SOCKS5 proxies are supported natively.
+
+```
+proxy="http://user:pass@host:port"
+```
+
+
+```
+proxy="socks5://user:pass@host:port"
+```
+
+
+```
+launch()
+```
+
+## Links
+- 📋 Changelog — [CHANGELOG.md](https://github.com/CloakHQ/CloakBrowser/blob/main/CHANGELOG.md)
+- 🌐 Website — [cloakbrowser.dev](https://cloakbrowser.dev)
+- 🐛 Bug reports & feature requests — [GitHub Issues](https://github.com/CloakHQ/CloakBrowser/issues)
+- 📦 PyPI — [pypi.org/project/cloakbrowser](https://pypi.org/project/cloakbrowser/)
+- 📦 npm — [npmjs.com/package/cloakbrowser](https://www.npmjs.com/package/cloakbrowser)
+- ☕ Support — [ko-fi.com/cloakhq](https://ko-fi.com/cloakhq)
+- 📧 Contact — [cloakhq@pm.me](mailto:cloakhq@pm.me)
+[CHANGELOG.md](https://github.com/CloakHQ/CloakBrowser/blob/main/CHANGELOG.md)
+[cloakbrowser.dev](https://cloakbrowser.dev)
+[GitHub Issues](https://github.com/CloakHQ/CloakBrowser/issues)
+[pypi.org/project/cloakbrowser](https://pypi.org/project/cloakbrowser/)
+[npmjs.com/package/cloakbrowser](https://www.npmjs.com/package/cloakbrowser)
+[ko-fi.com/cloakhq](https://ko-fi.com/cloakhq)
+[cloakhq@pm.me](mailto:cloakhq@pm.me)
+
+## Security
+All releases are signed for supply chain verification.
+
+```
+# Verify GPG signature (binary release tag) gpg --keyserver keyserver.ubuntu.com --recv-keys C60C0DDC9D0DE2DD git verify-tag chromium-v146.0.7680.177.3 # Verify GitHub binary attestation (Sigstore) gh attestation verify cloakbrowser-linux-x64.tar.gz --repo CloakHQ/cloakbrowser # Verify Docker image signature (Cosign/Sigstore) cosign verify \ --certificate-identity-regexp "https://github.com/CloakHQ/CloakBrowser/" \ --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \ cloakhq/cloakbrowser:latest
+```
+
+## License
+- Wrapper code (this repository) — MIT. See [LICENSE](https://github.com/CloakHQ/CloakBrowser/blob/main/LICENSE).
+- CloakBrowser binary (compiled Chromium) — free to use, no redistribution. See [BINARY-LICENSE.md](https://github.com/CloakHQ/CloakBrowser/blob/main/BINARY-LICENSE.md).
+[LICENSE](https://github.com/CloakHQ/CloakBrowser/blob/main/LICENSE)
+[BINARY-LICENSE.md](https://github.com/CloakHQ/CloakBrowser/blob/main/BINARY-LICENSE.md)
+
+## Contributing
+Issues and PRs welcome. If something isn't working, [open an issue](https://github.com/CloakHQ/CloakBrowser/issues) — we respond fast.
+
+## Contributors
+- [@evelaa123](https://github.com/evelaa123) — humanize behavior, persistent contexts, Windows fix
+- [@yahooguntu](https://github.com/yahooguntu) — persistent contexts
+- [@kitiho](https://github.com/kitiho) — null viewport fix
+- [@eofreternal](https://github.com/eofreternal) — humanConfig type fix
+- [@AlexTech314](https://github.com/AlexTech314) — AWS Lambda integration
+[@evelaa123](https://github.com/evelaa123)
+[@yahooguntu](https://github.com/yahooguntu)
+[@kitiho](https://github.com/kitiho)
+[@eofreternal](https://github.com/eofreternal)
+[@AlexTech314](https://github.com/AlexTech314)
+
+## About
+Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 30/30 tests passed.
+[cloakbrowser.dev/](https://cloakbrowser.dev/)
+
+### Topics
+[python](https://github.com/topics/python)
+[recaptcha](https://github.com/topics/recaptcha)
+[selenium](https://github.com/topics/selenium)
+[fingerprint](https://github.com/topics/fingerprint)
+[chromium](https://github.com/topics/chromium)
+[cloudflare](https://github.com/topics/cloudflare)
+[web-scraping](https://github.com/topics/web-scraping)
+[webscraping](https://github.com/topics/webscraping)
+[browser-automation](https://github.com/topics/browser-automation)
+[bot-detection](https://github.com/topics/bot-detection)
+[ai-agents](https://github.com/topics/ai-agents)
+[anti-detect](https://github.com/topics/anti-detect)
+[undetected](https://github.com/topics/undetected)
+[puppeteer](https://github.com/topics/puppeteer)
+[captcha-bypass](https://github.com/topics/captcha-bypass)
+[headless-browser](https://github.com/topics/headless-browser)
+[cloudflare-bypass](https://github.com/topics/cloudflare-bypass)
+[playwright](https://github.com/topics/playwright)
+[antidetect-browser](https://github.com/topics/antidetect-browser)
+[stealth-browser](https://github.com/topics/stealth-browser)
+
+### Resources
+[Readme](https://github.com/CloakHQ/CloakBrowser#readme-ov-file)
+
+### License
+[MIT license](https://github.com/CloakHQ/CloakBrowser#MIT-1-ov-file)
+
+### Uh oh!
+There was an error while loading. [Please reload this page](https://github.com/CloakHQ/CloakBrowser).
+[Activity](https://github.com/CloakHQ/CloakBrowser/activity)
+[Custom properties](https://github.com/CloakHQ/CloakBrowser/custom-properties)
+
+### Stars
+[1.4k
+        stars](https://github.com/CloakHQ/CloakBrowser/stargazers)
+
+### Watchers
+[22
+        watching](https://github.com/CloakHQ/CloakBrowser/watchers)
+
+### Forks
+[120
+        forks](https://github.com/CloakHQ/CloakBrowser/forks)
+[Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FCloakHQ%2FCloakBrowser&report=CloakHQ+%28user%29)
+
+## [Releases 15](https://github.com/CloakHQ/CloakBrowser/releases)
+
+[Releases
+      15](https://github.com/CloakHQ/CloakBrowser/releases)
+[Chromium v146.0.7680.177.3 — Stealth Build
+
+          Latest
+
+      Apr 16, 2026](https://github.com/CloakHQ/CloakBrowser/releases/tag/chromium-v146.0.7680.177.3)
+[+ 14 releases](https://github.com/CloakHQ/CloakBrowser/releases)
+
+### Uh oh!
+
+There was an error while loading. [Please reload this page](https://github.com/CloakHQ/CloakBrowser).
+- 
+
+
+
+
+            [ko-fi.com/cloakhq](https://ko-fi.com/cloakhq)
+
+
+[ko-fi.com/cloakhq](https://ko-fi.com/cloakhq)
+
+## [Packages 0](https://github.com/orgs/CloakHQ/packages?repo_name=CloakBrowser)
+
+[Packages
+      0](https://github.com/orgs/CloakHQ/packages?repo_name=CloakBrowser)
+
+### Uh oh!
+
+There was an error while loading. [Please reload this page](https://github.com/CloakHQ/CloakBrowser).
+
+## [Contributors](https://github.com/CloakHQ/CloakBrowser/graphs/contributors)
+
+[Contributors](https://github.com/CloakHQ/CloakBrowser/graphs/contributors)
+
+### Uh oh!
+
+There was an error while loading. [Please reload this page](https://github.com/CloakHQ/CloakBrowser).
+
+## Languages
+
+- 
+        [Python
+          52.5%](https://github.com/CloakHQ/CloakBrowser/search?l=python)
+
+- 
+        [TypeScript
+          43.8%](https://github.com/CloakHQ/CloakBrowser/search?l=typescript)
+
+- 
+        [JavaScript
+          3.5%](https://github.com/CloakHQ/CloakBrowser/search?l=javascript)
+
+- 
+
+
+
+
+        Other
+        0.2%
+
+
+[Python
+          52.5%](https://github.com/CloakHQ/CloakBrowser/search?l=python)
+[TypeScript
+          43.8%](https://github.com/CloakHQ/CloakBrowser/search?l=typescript)
+[JavaScript
+          3.5%](https://github.com/CloakHQ/CloakBrowser/search?l=javascript)
+
+### Footer navigation
+
+- 
+            [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- 
+            [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- 
+            [Security](https://github.com/security)
+
+- 
+            [Status](https://www.githubstatus.com/)
+
+- 
+            [Community](https://github.community/)
+
+- 
+            [Docs](https://docs.github.com/)
+
+- 
+            [Contact](https://support.github.com?tags=dotcom-footer)
+
+- 
+
+
+       Manage cookies
+
+
+
+- 
+
+
+      Do not share my personal information
+
+
+
+[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+[Security](https://github.com/security)
+[Status](https://www.githubstatus.com/)
+[Community](https://github.community/)
+[Docs](https://docs.github.com/)
+[Contact](https://support.github.com?tags=dotcom-footer)

@@ -1,0 +1,113 @@
+version: 1
+kind: mcp-browser-launch-config
+active_profile: cloak_default
+
+# This is a portable template. Replace ${...} placeholders with local values,
+# or let an agent resolve them from environment variables and the current repo.
+mcp:
+  server_name: mcp-browser
+  client_config: '${MCP_CLIENT_CONFIG_PATH}'
+  required_tool_count: 62
+
+runtime_env:
+  PYTHONUTF8: '1'
+  PYTHONIOENCODING: utf-8
+  UV_CACHE_DIR: '${MCP_BROWSER_PROJECT_ROOT}/.uv-cache'
+  CLOAKBROWSER_CACHE_DIR: '${MCP_BROWSER_PROJECT_ROOT}/.runtime/cloakbrowser-cache'
+  CLOAKBROWSER_AUTO_UPDATE: 'false'
+
+paths:
+  project_root: '${MCP_BROWSER_PROJECT_ROOT}'
+  chrome_executable: '${CHROME_EXECUTABLE_PATH}'
+  chrome_user_data_dir: '${CHROME_USER_DATA_DIR}'
+  chrome_profile_name: '${CHROME_PROFILE_NAME}'
+  extension_dir: '${MCP_BROWSER_PROJECT_ROOT}/extension'
+  cloak_profiles_root: '${MCP_BROWSER_PROJECT_ROOT}/.runtime/profiles'
+
+defaults: &browser_defaults
+  headless: false
+  locale: '${BROWSER_LOCALE}'
+  timezone: '${BROWSER_TIMEZONE}'
+  width: 1366
+  height: 768
+  url: about:blank
+
+launch_profiles:
+  cloak_default:
+    description: Production CloakBrowser run with normal humanized behavior.
+    arguments:
+      <<: *browser_defaults
+      adapter: cloakbrowser
+      profile_dir: '${MCP_BROWSER_PROJECT_ROOT}/.runtime/profiles/cloak-default'
+      humanize: true
+      human_preset: default
+      debug_cursor: false
+
+  cloak_careful:
+    description: Slower CloakBrowser run for sites where deliberate interaction is useful.
+    arguments:
+      <<: *browser_defaults
+      adapter: cloakbrowser
+      profile_dir: '${MCP_BROWSER_PROJECT_ROOT}/.runtime/profiles/cloak-careful'
+      humanize: true
+      human_preset: careful
+      debug_cursor: false
+
+  cloak_debug:
+    description: Visual debugging only. The red in-page cursor follows real Playwright/Cloak mouse events.
+    arguments:
+      <<: *browser_defaults
+      adapter: cloakbrowser
+      profile_dir: '${MCP_BROWSER_PROJECT_ROOT}/.runtime/profiles/cloak-debug'
+      humanize: true
+      human_preset: default
+      debug_cursor: true
+
+  cloak_speed:
+    description: Fastest CloakBrowser automation. No humanized pointer or typing behavior.
+    arguments:
+      <<: *browser_defaults
+      adapter: cloakbrowser
+      profile_dir: '${MCP_BROWSER_PROJECT_ROOT}/.runtime/profiles/cloak-speed'
+      humanize: false
+      debug_cursor: false
+
+  chromium_profile:
+    description: Existing Chrome-family profile through Chromium/CDP.
+    arguments:
+      <<: *browser_defaults
+      adapter: chromium
+      executable_path: '${CHROME_EXECUTABLE_PATH}'
+      profile_dir: '${CHROME_USER_DATA_DIR}'
+      extra_args:
+        - '--profile-directory=${CHROME_PROFILE_NAME}'
+      remote_debugging_port: 9222
+
+  extension_profile:
+    description: Existing Chrome-family profile with the unpacked MCP Browser extension loaded through CDP.
+    arguments:
+      <<: *browser_defaults
+      adapter: extension
+      executable_path: '${CHROME_EXECUTABLE_PATH}'
+      profile_dir: '${CHROME_USER_DATA_DIR}'
+      extension_path: '${MCP_BROWSER_PROJECT_ROOT}/extension'
+      load_extension: true
+      extra_args:
+        - '--profile-directory=${CHROME_PROFILE_NAME}'
+      remote_debugging_port: 9223
+
+session_policy:
+  always_store_session_id: true
+  always_store_default_tab_id: true
+  pass_session_id_when_multiple_sessions: true
+  pass_tab_id_when_multiple_tabs: true
+  cloak_profile_reuse: Use one dedicated profile_dir per active CloakBrowser session.
+  chrome_profile_rule: For Chromium/extension use the browser user-data root plus --profile-directory, not a profile leaf folder.
+
+workflow_refs:
+  browser_search_click_example: '../workflows/browser_search_click.example.mcp.yml'
+
+task_defaults:
+  search_engine_url: 'https://www.youtube.com'
+  search_box_selector: 'input[name="search_query"]'
+  result_link_selector: 'a#video-title, a[href*="/watch"], a[href*="/shorts"]'

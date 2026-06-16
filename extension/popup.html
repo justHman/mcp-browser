@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>MCP Browser</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: Inter, Segoe UI, system-ui, sans-serif;
+      }
+      body {
+        margin: 0;
+        width: 360px;
+        background: #f8fafc;
+        color: #111827;
+      }
+      main {
+        display: grid;
+        gap: 14px;
+        padding: 16px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      header img {
+        width: 32px;
+        height: 32px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 650;
+      }
+      .state {
+        margin-left: auto;
+        border-radius: 999px;
+        padding: 4px 8px;
+        background: #e5e7eb;
+        color: #374151;
+        font-size: 12px;
+      }
+      .state.connected {
+        background: #dcfce7;
+        color: #166534;
+      }
+      label {
+        display: grid;
+        gap: 5px;
+        color: #374151;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      input {
+        box-sizing: border-box;
+        width: 100%;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        padding: 9px 10px;
+        font: inherit;
+        background: white;
+        color: #111827;
+      }
+      button {
+        border: 0;
+        border-radius: 6px;
+        padding: 10px 12px;
+        background: #0f766e;
+        color: white;
+        font: inherit;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      button.disconnect {
+        background: #b91c1c;
+      }
+      pre {
+        min-height: 84px;
+        max-height: 160px;
+        overflow: auto;
+        margin: 0;
+        border: 1px solid #e5e7eb;
+        border-radius: 6px;
+        padding: 10px;
+        background: #ffffff;
+        color: #111827;
+        font-size: 12px;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icons/icon.svg" alt="">
+        <h1>MCP Browser</h1>
+        <span id="state" class="state">Offline</span>
+      </header>
+      <label>
+        Endpoint
+        <input id="endpoint" value="http://127.0.0.1:9009/extension/rendezvous">
+      </label>
+      <label>
+        Token
+        <input id="token" type="password" placeholder="Optional for local use">
+      </label>
+      <button id="connect">Connect</button>
+      <pre id="status"></pre>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

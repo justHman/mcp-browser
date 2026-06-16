@@ -1,0 +1,5 @@
+trên trình duyệt Chrome của bạn chưa thực sự mở tab YouTube nào cả
+
+Dự án đang ở "Phase 1 Scaffold": File browser.py hiện tại mới chỉ là khung sườn (Mock). Khi tôi ra lệnh mở tab, code Python chỉ tạo một bản ghi TabSession lưu vào RAM của máy chủ để xác nhận logic MCP Tool hoạt động đúng, chứ chưa hề gửi lệnh CDP (Chrome DevTools Protocol) nào xuống Extension.
+Phase tiếp theo (Phase 1b / Phase 1f): Đây là lúc bạn sẽ cần lập trình tiếp phần ExtensionAdapter trong Python và cập nhật background.js để nó thực sự mở kết nối WebSocket (hoặc dùng API chrome.tabs.create) điều khiển Chrome thật!
+Như vậy, toàn bộ luồng kết nối từ AI Agent -> MCP Server (qua stdio) -> Extension (qua Rendezvous port 9009) đã được khơi thông thành công. Bước khó nhất về luồng giao tiếp đã xong, việc còn lại của bạn là triển khai các lệnh điều khiển trình duyệt cụ thể! 

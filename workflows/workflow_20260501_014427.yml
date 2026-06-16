@@ -1,0 +1,21 @@
+{
+  "recording_id": "rec_0001",
+  "workflow": {
+    "name": "test_wf",
+    "version": 1,
+    "failure_mode": "stop",
+    "steps": [],
+    "repair_history": [],
+    "skill_plan": {
+      "file_name": "SKILL.md",
+      "workflow_glob": "*_workflow.yml",
+      "instructions": [
+        "Load test_wf workflow YAML.",
+        "Run workflow_replay_start with the full workflow fields.",
+        "Use workflow_replay_continue only when the job is waiting_for_agent."
+      ]
+    }
+  },
+  "yaml": "{\n  \"name\": \"test_wf\",\n  \"version\": 1,\n  \"failure_mode\": \"stop\",\n  \"steps\": [],\n  \"repair_history\": [],\n  \"skill_plan\": {\n    \"file_name\": \"SKILL.md\",\n    \"workflow_glob\": \"*_workflow.yml\",\n    \"instructions\": [\n      \"Load test_wf workflow YAML.\",\n      \"Run workflow_replay_start with the full workflow fields.\",\n      \"Use workflow_replay_continue only when the job is waiting_for_agent.\"\n    ]\n  }\n}",
+  "step_count": 0
+}

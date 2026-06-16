@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MCP Browser Test Page</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background: #f8f9fa;
+        }
+
+        .section {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 12px 0;
+        }
+
+        nav {
+            background: #333;
+            color: #fff;
+            padding: 8px 16px;
+        }
+
+        nav a {
+            color: #ccc;
+            margin-right: 12px;
+        }
+
+        footer {
+            background: #eee;
+            padding: 8px 16px;
+            margin-top: 20px;
+            font-size: 12px;
+        }
+
+        .ad-banner {
+            background: #fffbe6;
+            border: 1px solid #ffe58f;
+            padding: 8px;
+            margin: 8px 0;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation (should be stripped by Reader Mode) -->
+    <nav id="top-nav">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+    </nav>
+
+    <!-- Ad Banner (should be stripped by Reader Mode) -->
+    <div class="ad-banner" id="ad-block">
+        <script>/* loadAd(); */</script>
+        Buy phones at discount now!
+    </div>
+
+    <!-- Main Content (Reader Mode should extract this) -->
+    <main id="main-content">
+        <article class="post">
+            <h1>MCP Browser Test Page</h1>
+            <p class="author-info">Posted by <strong>Test Author</strong> at 10:00 AM</p>
+
+            <img src="https://example.com/test-image.jpg" alt="Test image for automation">
+
+            <p>This is the main content area of the test page. It contains enough text for the
+                readability algorithm to identify it as the primary article content. The page is
+                designed to test all 16 MCP browser automation tools including navigation, interaction,
+                extraction, and challenge detection.</p>
+
+            <div>This is a text in a div</div>
+
+            <h2>Form Section</h2>
+            <p>The following form elements are used to test interact and extract tools:</p>
+
+            <div class="section" id="form-section">
+                <form id="test-form">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter username"><br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email"><br><br>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password"><br><br>
+
+                    <label for="country">Country:</label>
+                    <select id="country" name="country">
+                        <option value="us">United States</option>
+                        <option value="vn">Vietnam</option>
+                        <option value="jp">Japan</option>
+                    </select><br><br>
+
+                    <label>
+                        <input type="checkbox" id="agree" name="agree"> I agree to terms
+                    </label><br><br>
+
+                    <label for="avatar">Upload avatar:</label>
+                    <input type="file" id="avatar" name="avatar"><br><br>
+
+                    <button type="button" id="submit-btn"
+                        onclick="document.getElementById('output').textContent='Submitted!'">
+                        Submit
+                    </button>
+                </form>
+                <div id="output"></div>
+            </div>
+
+            <h2>Content Extraction Test</h2>
+            <p>This section tests the Reader Mode markdown conversion. The readability algorithm
+                should extract this article content while stripping the navigation bar, ad banner,
+                sidebar, and footer. Links like <a href="/wiki/ai">this reference</a> should be
+                preserved as markdown links.</p>
+
+            <ul id="feature-list">
+                <li>Automated form filling and submission</li>
+                <li>Screenshot and snapshot capture</li>
+                <li>JavaScript execution and injection</li>
+                <li>Cookie and localStorage management</li>
+                <li>Video recording with ffmpeg integration</li>
+            </ul>
+
+            <h2>Additional Test Elements</h2>
+            <p>More content to ensure readability correctly identifies this as the main article.
+                The algorithm needs sufficient text density to distinguish article content from
+                boilerplate navigation and footer elements. This paragraph adds to that density.</p>
+
+            <p>Browser automation testing requires robust interaction with real DOM elements.
+                Each tool in the MCP browser suite handles a specific category of browser operations,
+                from low-level mouse movements to high-level page navigation and content extraction.</p>
+
+            <div id="hidden-data" data-testid="hidden" style="display:none">secret_value</div>
+        </article>
+    </main>
+
+    <!-- Sidebar (should be stripped by Reader Mode) -->
+    <aside id="sidebar">
+        <h3>Related Links</h3>
+        <ul>
+            <li><a href="/link1">Related Article 1</a></li>
+            <li><a href="/link2">Related Article 2</a></li>
+        </ul>
+    </aside>
+
+    <!-- Footer (should be stripped by Reader Mode) -->
+    <footer id="colophon">
+        <p>&copy; 2026 MCP Browser Test Suite. All rights reserved.</p>
+        <p>Contact: test@example.com | Privacy Policy | Terms of Service</p>
+    </footer>
+
+    <script>
+        // Set localStorage for testing
+        localStorage.setItem('test_key', 'test_value');
+    </script>
+</body>
+
+</html>

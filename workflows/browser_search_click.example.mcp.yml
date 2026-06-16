@@ -1,0 +1,100 @@
+version: 1
+kind: mcp-browser-agent-workflow
+name: browser_search_click_example
+launch_config: ../configs/launch.example.yml
+default_launch_profile: cloak_default
+execution_model: agent_calls_mcp_tools
+
+inputs:
+  launch_profile: cloak_default
+  start_url: '${SEARCH_ENGINE_URL}'
+  query: '${SEARCH_QUERY}'
+  search_box_selector: '${SEARCH_BOX_SELECTOR}'
+  result_link_selector: '${RESULT_LINK_SELECTOR}'
+  expected_final_url_contains:
+    - '${EXPECTED_FINAL_URL_CONTAINS}'
+
+notes:
+  - This is an example agent runbook, not a raw workflow_replay_start payload.
+  - Resolve dynamic refs from prior MCP results before calling the next tool.
+  - Use only mcp-browser tools for browser control.
+  - Copy this file for a real task and replace inputs/selectors with task-specific values.
+
+steps:
+  - id: read_launch_config
+    agent_action: read_yaml
+    path: ../configs/launch.example.yml
+    output: launch_config
+
+  - id: launch_browser
+    tool: browser_launch
+    arguments_from: launch_config.launch_profiles.${inputs.launch_profile}.arguments
+    overrides:
+      url: ${inputs.start_url}
+    save:
+      session_id: $.session_id
+      default_tab_id: $.default_tab_id
+
+  - id: wait_search_box
+    tool: wait_for_selector
+    arguments:
+      session_id: ${launch_browser.session_id}
+      tab_id: ${launch_browser.default_tab_id}
+      selector: ${inputs.search_box_selector}
+      timeout_s: 45
+    save:
+      search_ref: $.node.ref
+
+  - id: fill_search
+    tool: fill
+    arguments:
+      session_id: ${launch_browser.session_id}
+      tab_id: ${launch_browser.default_tab_id}
+      ref: ${wait_search_box.search_ref}
+      value: ${inputs.query}
+
+  - id: submit_search
+    tool: press_key
+    arguments:
+      session_id: ${launch_browser.session_id}
+      tab_id: ${launch_browser.default_tab_id}
+      key: Enter
+
+  - id: wait_results
+    agent_action: sleep
+    duration_s: 4
+
+  - id: wait_first_result
+    tool: wait_for_selector
+    arguments:
+      session_id: ${launch_browser.session_id}
+      tab_id: ${launch_browser.default_tab_id}
+      selector: ${inputs.result_link_selector}
+      timeout_s: 30
+    save:
+      result_ref: $.node.ref
+
+  - id: click_first_result
+    tool: click
+    arguments:
+      session_id: ${launch_browser.session_id}
+      tab_id: ${launch_browser.default_tab_id}
+      ref: ${wait_first_result.result_ref}
+
+  - id: wait_destination
+    agent_action: sleep
+    duration_s: 6
+
+  - id: verify_url
+    tool: get_url
+    arguments:
+      session_id: ${launch_browser.session_id}
+      tab_id: ${launch_browser.default_tab_id}
+    success_when:
+      any_contains: ${inputs.expected_final_url_contains}
+
+  - id: close_browser
+    tool: browser_close
+    run: finally
+    arguments:
+      session_id: ${launch_browser.session_id}
