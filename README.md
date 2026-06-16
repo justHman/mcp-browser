@@ -46,6 +46,7 @@ MCP Browser is built on **[CloakBrowser](https://github.com/CloakHQ/CloakBrowser
 | **Parallel multi-session** (N isolated browsers) | ✅ | ⚠️ single | ⚠️ single | ✅ | ❌ |
 | **Video recording** (ffmpeg) | ✅ | ❌ | ⚠️ trace | ✅ | ❌ |
 | **Record / replay workflows** | ✅ | ❌ | ❌ | ⚠️ | ❌ |
+| **Humanized input** (real cursor paths, char-by-char typing) | ✅ | ❌ | ❌ | ⚠️ | ❌ |
 | Captcha detect + pluggable solver | ✅ | ❌ | ❌ | ⚠️ | ❌ |
 | Semantic snapshot with `@eN` refs | ✅ | ✅ | ⚠️ | ✅ | ❌ |
 | Runs 100% local / self-hosted | ✅ | ✅ | ✅ | ❌ paid | ✅ |
@@ -53,7 +54,7 @@ MCP Browser is built on **[CloakBrowser](https://github.com/CloakHQ/CloakBrowser
 
 > Stars sourced from GitHub on 2026-06-16. `⚠️` = partial / requires extra setup. `☁️` = cloud-only.
 
-**The gap we fill:** no other open MCP server bundles *local stealth + parallel sessions + native video + replayable workflows* in one package. Each competitor has one or two of these — MCP Browser ships all four.
+**The gap we fill:** no other open MCP server bundles *local stealth + humanized input + parallel sessions + native video + replayable workflows* in one package. Each competitor has one or two of these — MCP Browser ships all five.
 
 ---
 
