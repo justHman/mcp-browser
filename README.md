@@ -25,9 +25,9 @@ Drive a real, fingerprint-resistant Chromium from Claude, Codex, VS Code Copilot
 
 <div align="center">
 
-<video src="https://github.com/justHman/mcp-browser/raw/main/assets/demo.mp4" poster="assets/demo-poster.png" controls muted width="720"></video>
+<a href="https://github.com/justHman/mcp-browser/raw/main/assets/demo.mp4"><img src="assets/demo.gif" alt="MCP Browser demo — 46 tools driven live against a real CloakBrowser window" width="720" /></a>
 
-<sub>If the player doesn't load, <a href="assets/demo.mp4">download the demo clip</a>.</sub>
+<sub>Click the GIF for the <a href="https://github.com/justHman/mcp-browser/raw/main/assets/demo.mp4">full-resolution MP4</a>.</sub>
 
 </div>
 
